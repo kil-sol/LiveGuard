@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "emergency-alert-frontend",
-    "slug": "emergency-alert-frontend",
+    "name": "LiveGuard",
+    "slug": "liveguard",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -13,17 +13,24 @@
       "backgroundColor": "#ffffff"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "This app needs to access to Location Services to track the users route and map it when requested.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "This app needs to access to Location Services to track the users route and map it when requested."
+      }
     },
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "permissions": ["ACCESS_FINE_LOCATION", "ACCESS_COARSE_LOCATION"]
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "scheme": "liveguard",
+    "plugins": ["expo-location", "expo-notifications"]
   }
 }
